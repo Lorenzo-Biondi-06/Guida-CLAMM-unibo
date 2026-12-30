@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Guida CLAMM · Management e Marketing (UniBo)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./resources/ios27-foundation.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="ios27-root unibo-app">
+  <!-- Ambient UniBo wallpaper layer so Liquid Glass refracts rich institucional depth -->
+  <div class="unibo-ambient" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--red"></div>
+    <div class="ambient-orb ambient-orb--bordeaux"></div>
+    <div class="ambient-orb ambient-orb--navy"></div>
+  </div>
+
+  <!-- Main scalable background wrapped for iOS 27 Sheet presentation -->
+  <div class="ios27-sheet-bg unibo-shell" id="appShell">
+    <!-- Top floating navigation chrome -->
+    <header class="unibo-nav-header">
+      <div class="unibo-nav-inner">
+        <div class="unibo-brand">
+          <span class="unibo-crest" aria-hidden="true">
+            <svg width="16" height="16"><use href="#sf-bookmark-fill"/></svg>
+          </span>
+          <div class="unibo-brand-text">
+            <span class="unibo-brand-title">Guida CLAMM</span>
+            <span class="unibo-brand-sub">Management &amp; Marketing · UniBo</span>
+          </div>
+        </div>
+
+        <div class="unibo-nav-actions">
+          <button
+            type="button"
+            class="unibo-pill-btn ios27-glass-sm"
+            id="openInfoBtn"
+            aria-label="Come funziona e impostazioni"
+          >
+            <svg width="16" height="16"><use href="#sf-slider-horizontal-3"/></svg>
+            <span class="hide-xs">Info &amp; Vetro</span>
+          </button>
+          <button
+            type="button"
+            class="unibo-icon-btn ios27-glass-sm"
+            data-ios27-theme="toggle"
+            id="themeToggleBtn"
+            aria-label="Cambia tema chiaro o scuro"
+            title="Cambia tema"
+          >
+            <svg width="17" height="17" id="themeIconSvg"><use href="#sf-moon-fill"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Scrollable main content -->
+    <main class="unibo-main" id="mainScroll">
+      <!-- Hero -->
+      <section class="unibo-hero">
+        <div class="unibo-eyebrow">
+          <svg width="13" height="13"><use href="#sf-sparkles"/></svg>
+          <span>Progetto vivo · A.A. 2026/2027 · Piano 6613</span>
+        </div>
+        <h1 class="unibo-large-title">Management &amp; Marketing</h1>
+        <p class="unibo-hero-copy">
+          La guida pratica del corso costruita <strong>esame dopo esame</strong>: man mano che sostengo gli esami (io o amici fidati), ogni scheda passa da <em>In aggiornamento</em> a <em>Disponibile</em> con piano per tempo, piano d'emergenza, modalità di svolgimento e domande reali.
+        </p>
+
+        <!-- Stats grid (grouped inset glass-free solid surfaces to avoid glass-on-glass nesting) -->
+        <div class="unibo-stats-grid">
+          <div class="unibo-stat-tile">
+            <div class="unibo-stat-value" id="statTotal">0</div>
+            <div class="unibo-stat-label">Insegnamenti ufficiali</div>
+          </div>
+          <div class="unibo-stat-tile">
+            <div class="unibo-stat-value unibo-stat-value--green" id="statReady">0</div>
+            <div class="unibo-stat-label">Schede complete</div>
+          </div>
+          <div class="unibo-stat-tile">
+            <div class="unibo-stat-value unibo-stat-value--amber" id="statPending">0</div>
+            <div class="unibo-stat-label">In aggiornamento</div>
+          </div>
+          <div class="unibo-stat-tile">
+            <div class="unibo-stat-value unibo-stat-value--red" id="statDone">0</div>
+            <div class="unibo-stat-label">I tuoi esami dati</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Honest MVP notice -->
+      <section class="unibo-grouped-card unibo-notice" aria-label="Avviso stato progetto">
+        <div class="unibo-notice-icon" aria-hidden="true">
+          <svg width="18" height="18"><use href="#sf-info-circle"/></svg>
+        </div>
+        <div class="unibo-notice-copy">
+          <strong>Scheletro iniziale (MVP):</strong> tutti i dati ufficiali (docenti, CFU, codici, SSD, link) provengono dal piano didattico UniBo A.A. 2026/2027. Nessun PDF piratato di libri e nessuna guida per copiare: solo strategia reale, modalità d'aula e risorse ufficiali.
+        </div>
+      </section>
+
+      <!-- Search + Filters -->
+      <section class="unibo-controls" id="searchSection">
+        <div class="unibo-search-wrap ios27-glass-sm">
+          <svg class="unibo-search-icon" width="17" height="17"><use href="#sf-magnifyingglass"/></svg>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Cerca esame, prof, codice o SSD (es. Marketing, Manaresi, 09511)…"
+            autocomplete="off"
+          />
+          <button type="button" id="clearSearchBtn" class="unibo-clear-btn" aria-label="Pulisci ricerca" hidden>
+            <svg width="16" height="16"><use href="#sf-xmark-circle-fill"/></svg>
+          </button>
+        </div>
+
+        <div class="unibo-filter-row">
+          <div class="unibo-filter-group" role="group" aria-label="Filtra per anno">
+            <span class="unibo-filter-caption">Anno</span>
+            <button type="button" class="unibo-chip is-active" data-filter="year" data-value="all">Tutti</button>
+            <button type="button" class="unibo-chip" data-filter="year" data-value="1">1°</button>
+            <button type="button" class="unibo-chip" data-filter="year" data-value="2">2°</button>
+            <button type="button" class="unibo-chip" data-filter="year" data-value="3">3°</button>
+          </div>
+
+          <div class="unibo-filter-group" role="group" aria-label="Filtra per ciclo">
+            <span class="unibo-filter-caption">Ciclo</span>
+            <button type="button" class="unibo-chip is-active" data-filter="period" data-value="all">Tutti</button>
+            <button type="button" class="unibo-chip" data-filter="period" data-value="1_ciclo">1° ciclo</button>
+            <button type="button" class="unibo-chip" data-filter="period" data-value="2_ciclo">2° ciclo</button>
+            <button type="button" class="unibo-chip" data-filter="period" data-value="annuale">Annuale</button>
+          </div>
+
+          <div class="unibo-filter-group" role="group" aria-label="Filtra per stato">
+            <span class="unibo-filter-caption">Stato</span>
+            <button type="button" class="unibo-chip is-active" data-filter="status" data-value="all">Tutte</button>
+            <button type="button" class="unibo-chip" data-filter="status" data-value="disponibile">Complete</button>
+            <button type="button" class="unibo-chip" data-filter="status" data-value="in_aggiornamento">In aggiornamento</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Catalog -->
+      <section id="catalogSection" aria-live="polite"></section>
+
+      <!-- Auth / Anti-sharing roadmap card -->
+      <section class="unibo-grouped-card unibo-roadmap">
+        <div class="unibo-roadmap-head">
+          <div class="unibo-roadmap-title-wrap">
+            <span class="unibo-lock-badge" aria-hidden="true">
+              <svg width="16" height="16"><use href="#sf-lock-fill"/></svg>
+            </span>
+            <div>
+              <h2>Accesso personale <code>@studio.unibo.it</code></h2>
+              <p class="unibo-roadmap-sub">Roadmap anti-condivisione (prossimo step)</p>
+            </div>
+          </div>
+          <span class="unibo-badge unibo-badge--neutral">In arrivo</span>
+        </div>
+        <p class="unibo-roadmap-copy">
+          Ora i tuoi progressi (“Da dare / In preparazione / Dato”) restano sul browser locale. Al lancio, l'accesso sarà <strong>senza password</strong> tramite <strong>Magic Link / codice OTP inviato solo alla casella istituzionale <code>@studio.unibo.it</code></strong>, con sessione singola attiva e watermark discreto dell'account: condividere l'accesso significherebbe cedere la propria email universitaria.
+        </p>
+      </section>
+
+      <footer class="unibo-footer">
+        <div>
+          Guida CLAMM · Progetto indipendente di studenti, non affiliato ufficialmente all'Alma Mater Studiorum.
+        </div>
+        <div class="unibo-footer-links">
+          <a href="https://corsi.unibo.it/laurea/ManagementMarketing" target="_blank" rel="noopener noreferrer">Sito corso UniBo</a>
+          <a href="https://corsi.unibo.it/laurea/ManagementMarketing/insegnamenti/piano/2026/6613/000/000/2026" target="_blank" rel="noopener noreferrer">Piano didattico 2026/27</a>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- iOS 27 Floating Liquid Glass Tab Bar Dock -->
+  <div class="ios27-tab-bar-dock unibo-dock" data-scroll-target="#mainScroll">
+    <nav class="ios27-tab-bar" role="tablist" aria-label="Navigazione rapida">
+      <span class="ios27-tab-lens" aria-hidden="true"></span>
+      <button type="button" class="ios27-tab-item is-active" role="tab" aria-selected="true" data-dock-year="all">
+        <svg class="ios27-tab-icon"><use href="#sf-square-grid-2x2-fill"/></svg>
+        <span class="ios27-tab-label">Tutti</span>
+      </button>
+      <button type="button" class="ios27-tab-item" role="tab" aria-selected="false" data-dock-year="1">
+        <svg class="ios27-tab-icon"><use href="#sf-bookmark"/></svg>
+        <span class="ios27-tab-label">1° Anno</span>
+      </button>
+      <button type="button" class="ios27-tab-item" role="tab" aria-selected="false" data-dock-year="2">
+        <svg class="ios27-tab-icon"><use href="#sf-star"/></svg>
+        <span class="ios27-tab-label">2° Anno</span>
+      </button>
+      <button type="button" class="ios27-tab-item" role="tab" aria-selected="false" data-dock-year="3">
+        <svg class="ios27-tab-icon"><use href="#sf-checkmark-circle-fill"/></svg>
+        <span class="ios27-tab-label">3° Anno</span>
+      </button>
+    </nav>
+    <button type="button" class="ios27-tab-prominent" id="dockSearchBtn" aria-label="Vai alla ricerca">
+      <svg width="20" height="20"><use href="#sf-magnifyingglass"/></svg>
+    </button>
+  </div>
+
+  <!-- iOS 27 Unified Sheet: Scheda Esame -->
+  <div id="courseSheet" class="ios27-sheet-backdrop" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+    <div class="ios27-sheet unibo-sheet">
+      <div class="ios27-sheet-grabber" aria-hidden="true"></div>
+
+      <div class="unibo-sheet-header">
+        <div class="unibo-sheet-title-col">
+          <div class="unibo-sheet-badges" id="sheetBadges"></div>
+          <h2 id="sheetTitle">Titolo Esame</h2>
+          <p id="sheetSubtitle" class="unibo-sheet-sub"></p>
+        </div>
+        <button type="button" class="unibo-sheet-close" id="closeCourseSheetBtn" aria-label="Chiudi scheda">
+          <svg width="16" height="16"><use href="#sf-xmark"/></svg>
+        </button>
+      </div>
+
+      <!-- Personal tracker strip -->
+      <div class="unibo-tracker-bar">
+        <span>Il tuo stato:</span>
+        <div class="unibo-tracker-pills">
+          <button type="button" class="unibo-tracker-btn" data-user-status="da_dare">Da dare</button>
+          <button type="button" class="unibo-tracker-btn" data-user-status="in_corso">In preparazione</button>
+          <button type="button" class="unibo-tracker-btn" data-user-status="dato">Dato ✓</button>
+        </div>
+      </div>
+
+      <!-- Tabs inside sheet -->
+      <div class="unibo-sheet-tabs" role="tablist" aria-label="Sezioni scheda esame">
+        <button type="button" class="unibo-stab is-active" role="tab" data-tab="overview">Identikit</button>
+        <button type="button" class="unibo-stab" role="tab" data-tab="strategyA">Piano A · Per tempo</button>
+        <button type="button" class="unibo-stab" role="tab" data-tab="strategyB">Piano B · All'ultimo</button>
+        <button type="button" class="unibo-stab" role="tab" data-tab="formatControl">Svolgimento &amp; Controllo</button>
+        <button type="button" class="unibo-stab" role="tab" data-tab="booksResources">Libri &amp; Risorse</button>
+        <button type="button" class="unibo-stab" role="tab" data-tab="questionsTraps">Domande &amp; Tranelli</button>
+      </div>
+
+      <div class="unibo-sheet-body" id="sheetBody"></div>
+    </div>
+  </div>
+
+  <!-- iOS 27 Unified Sheet: Info & Impostazioni Vetro -->
+  <div id="infoSheet" class="ios27-sheet-backdrop" role="dialog" aria-modal="true" aria-labelledby="infoTitle" hidden>
+    <div class="ios27-sheet unibo-sheet unibo-sheet--sm">
+      <div class="ios27-sheet-grabber" aria-hidden="true"></div>
+      <div class="unibo-sheet-header">
+        <div class="unibo-sheet-title-col">
+          <h2 id="infoTitle">Come cresce la guida</h2>
+          <p class="unibo-sheet-sub">Impostazioni Liquid Glass &amp; filosofia del progetto</p>
+        </div>
+        <button type="button" class="unibo-sheet-close" id="closeInfoSheetBtn" aria-label="Chiudi">
+          <svg width="16" height="16"><use href="#sf-xmark"/></svg>
+        </button>
+      </div>
+      <div class="unibo-sheet-body">
+        <!-- Live iOS 27 Transparency Slider -->
+        <div class="unibo-control-card">
+          <div class="unibo-control-head">
+            <span class="unibo-control-label">Trasparenza Liquid Glass</span>
+            <span class="unibo-control-val" data-ios27-transparency-value>0.50</span>
+          </div>
+          <input
+            type="range"
+            min="0"
+            max="1"
+            step="0.05"
+            value="0.5"
+            class="unibo-range"
+            data-ios27-transparency-control
+            aria-label="Trasparenza Liquid Glass"
+          />
+          <div class="unibo-range-legend">
+            <span>Più satinato</span>
+            <span>Predefinito</span>
+            <span>Ultra chiaro</span>
+          </div>
+        </div>
+
+        <div class="unibo-info-steps">
+          <div class="unibo-info-step">
+            <span class="step-num">1</span>
+            <div>
+              <strong>Scheletro ufficiale (adesso)</strong>
+              <p>Contiene tutti gli insegnamenti CLAMM Management e Marketing (A.A. 2026/2027) estratti dalle pagine ufficiali UniBo, marcati come <em>In aggiornamento</em>.</p>
+            </div>
+          </div>
+          <div class="unibo-info-step">
+            <span class="step-num">2</span>
+            <div>
+              <strong>Aggiornamento progressivo</strong>
+              <p>Man mano che do gli esami (io o colleghi fidati), trasformiamo le info grezze in schede chiare: cosa fare per tempo, cosa tagliare all'ultimo, modalità, materiali ammessi e domande tipo.</p>
+            </div>
+          </div>
+          <div class="unibo-info-step">
+            <span class="step-num">3</span>
+            <div>
+              <strong>Login <code>@studio.unibo.it</code></strong>
+              <p>Al lancio commerciale: accesso personale senza password via Magic Link/OTP sulla mail universitaria, sessione singola attiva e watermark discreto.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./data/courses.js"></script>
+  <script type="module" src="./resources/ios27-refraction.js"></script>
+  <script src="./app.js"></script>
+  <script>
+    fetch('./resources/sf-symbols-kit.svg')
+      .then((r) => r.text())
+      .then((svg) => document.body.insertAdjacentHTML('afterbegin', svg))
+      .catch(() => {});
+  </script>
+</body>
+</html>

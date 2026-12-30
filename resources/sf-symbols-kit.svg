@@ -1,0 +1,322 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="position:fixed;width:0;height:0;overflow:hidden;pointer-events:none" aria-hidden="true">
+  <!-- SF Symbols 7 Web Kit (64 glyphs, 24x24 optical grid, Semibold 1.9px stroke floor) -->
+
+  <!-- ================= STATUS BAR (4) ================= -->
+  <symbol id="sf-cellular" viewBox="0 0 24 24">
+    <rect x="3.8" y="15" width="2.6" height="4.5" rx="1.3" fill="currentColor" data-step="1" data-layer="primary" style="opacity:var(--sf-step-1,var(--sf-layer-primary,1))"/>
+    <rect x="8.4" y="11.5" width="2.6" height="8" rx="1.3" fill="currentColor" data-step="2" data-layer="primary" style="opacity:var(--sf-step-2,var(--sf-layer-primary,1))"/>
+    <rect x="13" y="8" width="2.6" height="11.5" rx="1.3" fill="currentColor" data-step="3" data-layer="secondary" style="opacity:var(--sf-step-3,var(--sf-layer-secondary,1))"/>
+    <rect x="17.6" y="4.5" width="2.6" height="15" rx="1.3" fill="currentColor" data-step="4" data-layer="tertiary" style="opacity:var(--sf-step-4,var(--sf-layer-tertiary,1))"/>
+  </symbol>
+
+  <symbol id="sf-wifi" viewBox="0 0 24 24">
+    <circle cx="12" cy="18.2" r="1.45" fill="currentColor" data-step="1" data-layer="primary" style="opacity:var(--sf-step-1,var(--sf-layer-primary,1))"/>
+    <path d="M9.19 15.08a4.2 4.2 0 0 1 5.62 0" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" data-step="2" data-layer="primary" style="opacity:var(--sf-step-2,var(--sf-layer-primary,1))"/>
+    <path d="M6.65 12.26a8 8 0 0 1 10.7 0" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" data-step="3" data-layer="secondary" style="opacity:var(--sf-step-3,var(--sf-layer-secondary,1))"/>
+    <path d="M4.1 9.43a11.8 11.8 0 0 1 15.8 0" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" data-step="4" data-layer="tertiary" style="opacity:var(--sf-step-4,var(--sf-layer-tertiary,1))"/>
+  </symbol>
+
+  <symbol id="sf-battery-100" viewBox="0 0 24 24">
+    <rect x="2" y="7" width="17.5" height="10" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.6" data-layer="secondary" style="opacity:var(--sf-layer-secondary,1)"/>
+    <rect x="4.1" y="9.1" width="13.3" height="5.8" rx="1.2" fill="currentColor" data-layer="primary" style="opacity:var(--sf-layer-primary,1)"/>
+    <path d="M20.8 10.1a1.5 1.5 0 0 1 0 3.8Z" fill="currentColor" data-layer="tertiary" style="opacity:var(--sf-layer-tertiary,1)"/>
+  </symbol>
+
+  <symbol id="sf-location-fill" viewBox="0 0 24 24">
+    <path d="M20.3 3.7c.5.5.6 1.1.3 1.7l-6.6 15c-.4.9-1.7.8-2-.1l-1.9-5.8-5.8-1.9c-.9-.3-1-1.6-.1-2l15-6.6c.6-.3 1.2-.2 1.7.3Z" fill="currentColor"/>
+  </symbol>
+
+  <!-- ================= NAVIGATION (10) ================= -->
+  <symbol id="sf-chevron-left" viewBox="0 0 24 24">
+    <path d="M14.75 5 7.75 12l7 7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="sf-chevron-right" viewBox="0 0 24 24">
+    <path d="M9.25 5 16.25 12l-7 7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="sf-chevron-down" viewBox="0 0 24 24">
+    <path d="M5 9.25 12 16.25l7-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="sf-chevron-up" viewBox="0 0 24 24">
+    <path d="M5 14.75 12 7.75l7 7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="sf-xmark" viewBox="0 0 24 24">
+    <path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="sf-plus" viewBox="0 0 24 24">
+    <path d="M12 4.5v15M4.5 12h15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="sf-minus" viewBox="0 0 24 24">
+    <path d="M4.5 12h15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="sf-ellipsis" viewBox="0 0 24 24">
+    <circle cx="5.5" cy="12" r="1.7" fill="currentColor"/>
+    <circle cx="12" cy="12" r="1.7" fill="currentColor"/>
+    <circle cx="18.5" cy="12" r="1.7" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="sf-sidebar-left" viewBox="0 0 24 24">
+    <rect x="3" y="4.5" width="18" height="15" rx="2.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+    <path d="M9 4.5v15M5.4 8.5h1.2M5.4 11.5h1.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="sf-line-3-horizontal" viewBox="0 0 24 24">
+    <path d="M4 6.5h16M4 12h16M4 17.5h16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+  </symbol>
+
+  <!-- ================= TABS & CORE UI (20) ================= -->
+  <symbol id="sf-house" viewBox="0 0 24 24">
+    <path d="M3.5 10.6 12 3.8l8.5 6.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5.5 9.2v9.3A1.5 1.5 0 0 0 7 20h2.8v-4.6a2.2 2.2 0 0 1 4.4 0V20H17a1.5 1.5 0 0 0 1.5-1.5V9.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="sf-house-fill" viewBox="0 0 24 24">
+    <path d="M12.64 3.45a1 1 0 0 0-1.28 0L2.8 10.55a.9.9 0 0 0 .57 1.6H5v6.6A1.75 1.75 0 0 0 6.75 20.5h3.05v-4.75a2.2 2.2 0 0 1 4.4 0v4.75h3.05A1.75 1.75 0 0 0 19 18.75v-6.6h1.63a.9.9 0 0 0 .57-1.6l-8.56-7.1Z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="sf-magnifyingglass" viewBox="0 0 24 24">
+    <circle cx="10.5" cy="10.5" r="6.25" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    <path d="m15.1 15.1 4.6 4.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="sf-bell" viewBox="0 0 24 24">
+    <path d="M12 3.2v1.1M7.3 10.2a4.7 4.7 0 0 1 9.4 0c0 3.7 1.3 5.2 2.1 6.1.3.4 0 1-.5 1H5.7c-.5 0-.8-.6-.5-1 .8-.9 2.1-2.4 2.1-6.1Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M9.7 18.7a2.4 2.4 0 0 0 4.6 0" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="sf-bell-fill" viewBox="0 0 24 24">
+    <path d="M12 2.9a1 1 0 0 1 1 1v.58a5.4 5.4 0 0 1 4.4 5.32c0 3.45 1.25 4.95 2.08 5.92.54.63.09 1.58-.74 1.58H5.26c-.83 0-1.28-.95-.74-1.58.83-.97 2.08-2.47 2.08-5.92A5.4 5.4 0 0 1 11 4.48V3.9a1 1 0 0 1 1-1Z" fill="currentColor" data-layer="primary" style="opacity:var(--sf-layer-primary,1)"/>
+    <path d="M9.4 18.6h5.2a2.7 2.7 0 0 1-5.2 0Z" fill="currentColor" data-layer="secondary" style="opacity:var(--sf-layer-secondary,1)"/>
+  </symbol>
+
+  <symbol id="sf-gearshape" viewBox="0 0 24 24">
+    <path d="M10.59 5.65L10.79 2.78L13.21 2.78L13.41 5.65L15.49 6.52L17.66 4.62L19.38 6.34L17.48 8.51L18.35 10.59L21.22 10.79L21.22 13.21L18.35 13.41L17.48 15.49L19.38 17.66L17.66 19.38L15.49 17.48L13.41 18.35L13.21 21.22L10.79 21.22L10.59 18.35L8.51 17.48L6.34 19.38L4.62 17.66L6.52 15.49L5.65 13.41L2.78 13.21L2.78 10.79L5.65 10.59L6.52 8.51L4.62 6.34L6.34 4.62L8.51 6.52Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+    <circle cx="12" cy="12" r="2.9" fill="none" stroke="currentColor" stroke-width="1.9"/>
+  </symbol>
+
+  <symbol id="sf-gearshape-fill" viewBox="0 0 24 24">
+    <path fill-rule="evenodd" d="M10.59 5.65L10.79 2.78L13.21 2.78L13.41 5.65L15.49 6.52L17.66 4.62L19.38 6.34L17.48 8.51L18.35 10.59L21.22 10.79L21.22 13.21L18.35 13.41L17.48 15.49L19.38 17.66L17.66 19.38L15.49 17.48L13.41 18.35L13.21 21.22L10.79 21.22L10.59 18.35L8.51 17.48L6.34 19.38L4.62 17.66L6.52 15.49L5.65 13.41L2.78 13.21L2.78 10.79L5.65 10.59L6.52 8.51L4.62 6.34L6.34 4.62L8.51 6.52ZM12 8.75a3.25 3.25 0 1 0 0 6.5 3.25 3.25 0 0 0 0-6.5Z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="sf-person-crop-circle" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    <circle cx="12" cy="9.2" r="2.8" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    <path d="M6.34 19.25a5.75 5.1 0 0 1 11.32 0" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="sf-person-crop-circle-fill" viewBox="0 0 24 24">
+    <path fill-rule="evenodd" d="M12 2.5a9.5 9.5 0 1 0 0 19 9.5 9.5 0 0 0 0-19ZM12 6.4a2.9 2.9 0 1 0 0 5.8 2.9 2.9 0 0 0 0-5.8ZM6.16 17.9a5.85 4.4 0 0 1 11.68 0A8.3 8.3 0 0 1 6.16 17.9Z" fill="currentColor" data-layer="secondary" style="opacity:var(--sf-layer-secondary,1)"/>
+    <path d="M12 6.4a2.9 2.9 0 1 0 0 5.8 2.9 2.9 0 0 0 0-5.8ZM6.16 17.9a5.85 4.4 0 0 1 11.68 0A8.3 8.3 0 0 1 6.16 17.9Z" fill="currentColor" data-layer="primary" style="opacity:var(--sf-hier-fg,0)"/>
+  </symbol>
+
+  <symbol id="sf-star" viewBox="0 0 24 24">
+    <path d="M12 3.1L14.44 8.94L20.75 9.46L15.95 13.58L17.41 19.74L12 16.45L6.59 19.74L8.05 13.58L3.25 9.46L9.56 8.94Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="sf-star-fill" viewBox="0 0 24 24">
+    <path d="M12 3.1L14.44 8.94L20.75 9.46L15.95 13.58L17.41 19.74L12 16.45L6.59 19.74L8.05 13.58L3.25 9.46L9.56 8.94Z" fill="currentColor" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="sf-heart" viewBox="0 0 24 24">
+    <path d="M12 19.6C8 16.8 4.2 13.5 4.2 9.2A4.4 4.4 0 0 1 12 6.5a4.4 4.4 0 0 1 7.8 2.7c0 4.3-3.8 7.6-7.8 10.4Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="sf-heart-fill" viewBox="0 0 24 24">
+    <path d="M12 20.1C7.7 17.1 3.6 13.6 3.6 9.1A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 8.4 3.1c0 4.5-4.1 8-8.4 11Z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="sf-bookmark" viewBox="0 0 24 24">
+    <path d="M6.4 5.8A2 2 0 0 1 8.4 3.8h7.2a2 2 0 0 1 2 2v14.1c0 .58-.64.93-1.12.6L12 17.4l-4.48 3.1c-.48.33-1.12-.02-1.12-.6V5.8Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="sf-bookmark-fill" viewBox="0 0 24 24">
+    <path d="M6.2 5.7A2.2 2.2 0 0 1 8.4 3.5h7.2a2.2 2.2 0 0 1 2.2 2.2v14.3c0 .7-.77 1.12-1.35.72L12 17.6l-4.45 3.12c-.58.4-1.35-.02-1.35-.72V5.7Z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="sf-square-grid-2x2" viewBox="0 0 24 24">
+    <rect x="3.8" y="3.8" width="6.8" height="6.8" rx="1.7" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    <rect x="13.4" y="3.8" width="6.8" height="6.8" rx="1.7" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    <rect x="3.8" y="13.4" width="6.8" height="6.8" rx="1.7" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    <rect x="13.4" y="13.4" width="6.8" height="6.8" rx="1.7" fill="none" stroke="currentColor" stroke-width="1.9"/>
+  </symbol>
+
+  <symbol id="sf-square-grid-2x2-fill" viewBox="0 0 24 24">
+    <rect x="3.5" y="3.5" width="7.4" height="7.4" rx="2" fill="currentColor"/>
+    <rect x="13.1" y="3.5" width="7.4" height="7.4" rx="2" fill="currentColor"/>
+    <rect x="3.5" y="13.1" width="7.4" height="7.4" rx="2" fill="currentColor"/>
+    <rect x="13.1" y="13.1" width="7.4" height="7.4" rx="2" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="sf-sparkles" viewBox="0 0 24 24">
+    <path d="M9.5 4.6Q10.86 10.53 15.7 12.2Q10.86 13.87 9.5 19.8Q8.14 13.87 3.3 12.2Q8.14 10.53 9.5 4.6Z" fill="currentColor" data-layer="primary" style="opacity:var(--sf-layer-primary,1)"/>
+    <path d="M18.2 2.6Q18.9 5 21 5.8Q18.9 6.6 18.2 9Q17.5 6.6 15.4 5.8Q17.5 5 18.2 2.6Z" fill="currentColor" data-layer="secondary" style="opacity:var(--sf-layer-secondary,1)"/>
+    <path d="M18.2 15.1Q18.72 16.9 20.3 17.5Q18.72 18.1 18.2 19.9Q17.68 18.1 16.1 17.5Q17.68 16.9 18.2 15.1Z" fill="currentColor" data-layer="tertiary" style="opacity:var(--sf-layer-tertiary,1)"/>
+  </symbol>
+
+  <symbol id="sf-diamond-fill" viewBox="0 0 24 24">
+    <path d="M11.15 3.65a1.2 1.2 0 0 1 1.7 0l7.5 7.5a1.2 1.2 0 0 1 0 1.7l-7.5 7.5a1.2 1.2 0 0 1-1.7 0l-7.5-7.5a1.2 1.2 0 0 1 0-1.7l7.5-7.5Z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="sf-globe" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    <ellipse cx="12" cy="12" rx="4" ry="9.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    <path d="M3.3 9.2h17.4M3.3 14.8h17.4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  </symbol>
+
+  <!-- ================= ACTIONS & SETTINGS (30) ================= -->
+  <symbol id="sf-square-and-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 3.2v11.3M8.2 7 12 3.2 15.8 7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M8.5 9.5H6.6A2.1 2.1 0 0 0 4.5 11.6v6.8a2.1 2.1 0 0 0 2.1 2.1h10.8a2.1 2.1 0 0 0 2.1-2.1v-6.8a2.1 2.1 0 0 0-2.1-2.1h-1.9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="sf-trash" viewBox="0 0 24 24">
+    <path d="M4.5 6.8h15M9.2 6.8V4.9A1.4 1.4 0 0 1 10.6 3.5h2.8a1.4 1.4 0 0 1 1.4 1.4v1.9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M6.4 6.8l.9 11.9a1.8 1.8 0 0 0 1.8 1.7h5.8a1.8 1.8 0 0 0 1.8-1.7l.9-11.9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M10.1 10.4v6.5M13.9 10.4v6.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="sf-pencil" viewBox="0 0 24 24">
+    <path d="M16.5 4.2a2.1 2.1 0 0 1 3 3L8.2 18.5 4 19.7l1.2-4.2L16.5 4.2Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m14.3 6.4 3 3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="sf-doc-on-doc" viewBox="0 0 24 24">
+    <rect x="8.2" y="6.8" width="10.8" height="13.7" rx="2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+    <path d="M15.8 6.8V5.5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h1.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="sf-checkmark" viewBox="0 0 24 24">
+    <path d="M4.8 12.6 9.6 17.4 19.2 6.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="sf-checkmark-circle-fill" viewBox="0 0 24 24">
+    <path fill-rule="evenodd" d="M12 2.5a9.5 9.5 0 1 0 0 19 9.5 9.5 0 0 0 0-19ZM7.09 13.01L10.62 16.53L17.12 9.69A1 1 0 0 0 15.68 8.31L10.58 13.67L8.51 11.59A1 1 0 0 0 7.09 13.01Z" fill="currentColor" data-layer="secondary" style="opacity:var(--sf-layer-secondary,1)"/>
+    <path d="M7.09 13.01L10.62 16.53L17.12 9.69A1 1 0 0 0 15.68 8.31L10.58 13.67L8.51 11.59A1 1 0 0 0 7.09 13.01Z" fill="currentColor" data-layer="primary" style="opacity:var(--sf-hier-fg,0)"/>
+  </symbol>
+
+  <symbol id="sf-xmark-circle-fill" viewBox="0 0 24 24">
+    <path fill-rule="evenodd" d="M12 2.5a9.5 9.5 0 1 0 0 19 9.5 9.5 0 0 0 0-19ZM9.47 8.13L12 10.66L14.53 8.13A0.95 0.95 0 0 1 15.87 9.47L13.34 12L15.87 14.53A0.95 0.95 0 0 1 14.53 15.87L12 13.34L9.47 15.87A0.95 0.95 0 0 1 8.13 14.53L10.66 12L8.13 9.47A0.95 0.95 0 0 1 9.47 8.13Z" fill="currentColor" data-layer="secondary" style="opacity:var(--sf-layer-secondary,1)"/>
+    <path d="M9.47 8.13L12 10.66L14.53 8.13A0.95 0.95 0 0 1 15.87 9.47L13.34 12L15.87 14.53A0.95 0.95 0 0 1 14.53 15.87L12 13.34L9.47 15.87A0.95 0.95 0 0 1 8.13 14.53L10.66 12L8.13 9.47A0.95 0.95 0 0 1 9.47 8.13Z" fill="currentColor" data-layer="primary" style="opacity:var(--sf-hier-fg,0)"/>
+  </symbol>
+
+  <symbol id="sf-info-circle" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    <path d="M12 11.2v5.1" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+    <circle cx="12" cy="7.7" r="1.2" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="sf-exclamationmark-triangle-fill" viewBox="0 0 24 24">
+    <path fill-rule="evenodd" d="M10.7 4.9c.58-1 2.02-1 2.6 0l7.4 12.8c.58 1-.14 2.25-1.3 2.25H4.6c-1.16 0-1.88-1.25-1.3-2.25L10.7 4.9ZM12 8.7c.55 0 1 .45 1 1v4.1a1 1 0 1 1-2 0V9.7c0-.55.45-1 1-1Zm0 7.5a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2Z" fill="currentColor" data-layer="secondary" style="opacity:var(--sf-layer-secondary,1)"/>
+    <path d="M12 8.7c.55 0 1 .45 1 1v4.1a1 1 0 1 1-2 0V9.7c0-.55.45-1 1-1Zm0 7.5a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2Z" fill="currentColor" data-layer="primary" style="opacity:var(--sf-hier-fg,0)"/>
+  </symbol>
+
+  <symbol id="sf-slider-horizontal-3" viewBox="0 0 24 24">
+    <path d="M4 6.5h9M17 6.5h3M4 12h3M11 12h9M4 17.5h8M16 17.5h4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+    <circle cx="15" cy="6.5" r="2" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    <circle cx="9" cy="12" r="2" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    <circle cx="14" cy="17.5" r="2" fill="none" stroke="currentColor" stroke-width="1.9"/>
+  </symbol>
+
+  <symbol id="sf-sun-max-fill" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="4.5" fill="currentColor"/>
+    <path d="M19.1 12L21.4 12M17.02 17.02L18.65 18.65M12 19.1L12 21.4M6.98 17.02L5.35 18.65M4.9 12L2.6 12M6.98 6.98L5.35 5.35M12 4.9L12 2.6M17.02 6.98L18.65 5.35" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="sf-moon-fill" viewBox="0 0 24 24">
+    <path d="M19.8 14.3A7.8 7.8 0 0 1 9.7 4.2a8.2 8.2 0 1 0 10.1 10.1Z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="sf-speaker-wave-2-fill" viewBox="0 0 24 24">
+    <path d="M3.5 9.7c0-.7.55-1.25 1.25-1.25h2.6l4.15-3.4a.9.9 0 0 1 1.5.7v12.5a.9.9 0 0 1-1.5.7l-4.15-3.4h-2.6A1.25 1.25 0 0 1 3.5 14.3V9.7Z" fill="currentColor" data-layer="primary" style="opacity:var(--sf-layer-primary,1)"/>
+    <path d="M15.8 9.2a4 4 0 0 1 0 5.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" data-step="1" data-layer="secondary" style="opacity:var(--sf-step-1,var(--sf-layer-secondary,1))"/>
+    <path d="M18.3 6.7a7.5 7.5 0 0 1 0 10.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" data-step="2" data-layer="tertiary" style="opacity:var(--sf-step-2,var(--sf-layer-tertiary,1))"/>
+  </symbol>
+
+  <symbol id="sf-mic-fill" viewBox="0 0 24 24">
+    <rect x="9" y="3.2" width="6" height="10.6" rx="3" fill="currentColor"/>
+    <path d="M6.4 11a5.6 5.6 0 0 0 11.2 0M12 16.6v3.7M8.8 20.3h6.4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="sf-camera-fill" viewBox="0 0 24 24">
+    <path fill-rule="evenodd" d="M8.9 4.5h6.2c.6 0 1.15.32 1.44.84l.86 1.46H19a2.5 2.5 0 0 1 2.5 2.5v7.9a2.5 2.5 0 0 1-2.5 2.5H5a2.5 2.5 0 0 1-2.5-2.5V9.3A2.5 2.5 0 0 1 5 6.8h1.6l.86-1.46c.29-.52.84-.84 1.44-.84ZM12 9.5a3.7 3.7 0 1 0 0 7.4 3.7 3.7 0 0 0 0-7.4Zm0 1.6a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2Zm5.6-2.35a.85.85 0 1 0 0 1.7.85.85 0 0 0 0-1.7Z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="sf-photo" viewBox="0 0 24 24">
+    <rect x="3.2" y="4.8" width="17.6" height="14.4" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    <circle cx="8.2" cy="9.2" r="1.4" fill="currentColor"/>
+    <path d="M4.2 16.8l4.4-4.2 3.1 3 3.2-3.5 4.9 4.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="sf-folder-fill" viewBox="0 0 24 24">
+    <path d="M2.8 7.2A2.5 2.5 0 0 1 5.3 4.7h3.9c.7 0 1.36.32 1.8.86l1.05 1.34h6.65a2.5 2.5 0 0 1 2.5 2.5v7.8a2.5 2.5 0 0 1-2.5 2.5H5.3a2.5 2.5 0 0 1-2.5-2.5V7.2Z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="sf-paperplane-fill" viewBox="0 0 24 24">
+    <path d="M20.4 3.6c.45.45.58 1.13.3 1.72l-6.1 14.9c-.4 1-1.8.95-2.12-.07l-1.56-5.08a.5.5 0 0 1 .12-.5l6.86-6.86a.5.5 0 0 0-.7-.7l-6.86 6.86a.5.5 0 0 1-.5.12l-5.08-1.56c-1.02-.32-1.07-1.72-.07-2.12l14.9-6.1c.59-.28 1.27-.15 1.72.3Z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="sf-arrow-up-circle-fill" viewBox="0 0 24 24">
+    <path fill-rule="evenodd" d="M12 2.5a9.5 9.5 0 1 0 0 19 9.5 9.5 0 0 0 0-19ZM12 6.26L16.47 10.73A0.95 0.95 0 0 1 15.13 12.07L12.95 9.89L12.95 16.5A0.95 0.95 0 0 1 11.05 16.5L11.05 9.89L8.87 12.07A0.95 0.95 0 0 1 7.53 10.73Z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="sf-play-fill" viewBox="0 0 24 24">
+    <path d="M7.2 5.45c0-.95 1.04-1.54 1.86-1.04l10.2 6.55a1.22 1.22 0 0 1 0 2.08l-10.2 6.55c-.82.5-1.86-.09-1.86-1.04V5.45Z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="sf-pause-fill" viewBox="0 0 24 24">
+    <rect x="6.4" y="4.8" width="4" height="14.4" rx="1.4" fill="currentColor"/>
+    <rect x="13.6" y="4.8" width="4" height="14.4" rx="1.4" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="sf-faceid" viewBox="0 0 24 24">
+    <path d="M3.8 8V6a2.2 2.2 0 0 1 2.2-2.2h2M16 3.8h2A2.2 2.2 0 0 1 20.2 6v2M20.2 16v2a2.2 2.2 0 0 1-2.2 2.2h-2M8 20.2H6A2.2 2.2 0 0 1 3.8 18v-2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+    <path d="M8.7 9v1.5M15.3 9v1.5M12 9.2v3.3a.9.9 0 0 1-.9.9h-.5M8.7 15.6a4.8 4.8 0 0 0 6.6 0" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="sf-lock-fill" viewBox="0 0 24 24">
+    <path d="M8.2 10.2V7.6a3.8 3.8 0 0 1 7.6 0v2.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <rect x="5" y="10" width="14" height="10.6" rx="2.6" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="sf-eye" viewBox="0 0 24 24">
+    <path d="M2.5 12s3.6-6.2 9.5-6.2 9.5 6.2 9.5 6.2-3.6 6.2-9.5 6.2S2.5 12 2.5 12Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+    <circle cx="12" cy="12" r="2.8" fill="none" stroke="currentColor" stroke-width="1.9"/>
+  </symbol>
+
+  <symbol id="sf-eye-slash" viewBox="0 0 24 24">
+    <path d="M10.2 6.05A10.2 10.2 0 0 1 12 5.8c5.9 0 9.5 6.2 9.5 6.2a16.8 16.8 0 0 1-2.9 3.65M13.8 17.95a10 10 0 0 1-1.8.25c-5.9 0-9.5-6.2-9.5-6.2a16.8 16.8 0 0 1 3-3.75" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M14.7 11.7A2.7 2.7 0 0 0 12.3 9.3M9.9 10.2a2.7 2.7 0 0 0 3.9 3.9M4 4l16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="sf-airplane" viewBox="0 0 24 24">
+    <path d="M12 2.8c.75 0 1.35.6 1.35 1.35v4.4l7.05 4.4c.38.24.6.66.6 1.1v.9c0 .55-.52.95-1.05.8l-6.6-1.85v4.1l2.35 1.7c.25.18.4.47.4.78v.72c0 .48-.44.84-.91.74L12 21.1l-3.19.84c-.47.1-.91-.26-.91-.74v-.72c0-.31.15-.6.4-.78l2.35-1.7v-4.1l-6.6 1.85c-.53.15-1.05-.25-1.05-.8v-.9c0-.44.22-.86.6-1.1l7.05-4.4v-4.4C10.65 3.4 11.25 2.8 12 2.8Z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="sf-bluetooth" viewBox="0 0 24 24">
+    <path d="M7.4 7.6 16.6 16.2 12 20.5V3.5l4.6 4.3-9.2 8.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="sf-paintbrush-fill" viewBox="0 0 24 24">
+    <path d="M18.18 3.82a1.75 1.75 0 0 1 2.47 2.47l-7.25 7.76-2.95-2.95 7.73-7.28Z" fill="currentColor"/>
+    <path d="M9.75 12.25a3.35 3.35 0 0 0-4.7 1.25c-.58 1.05-.56 2.5-1.85 3.55-.64.52-.2 1.6.64 1.75 2.38.43 4.92-.18 6.13-2.05a3.35 3.35 0 0 0-.22-4.5Z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="sf-wand-and-stars" viewBox="0 0 24 24">
+    <path d="M4.2 19.8 14.8 9.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="m12.8 11.2 2-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M16.2 3.2Q16.7 5 18.5 5.5Q16.7 6 16.2 7.8Q15.7 6 13.9 5.5Q15.7 5 16.2 3.2Z" fill="currentColor"/>
+    <path d="M19.3 10.6Q19.65 11.9 21 12.25Q19.65 12.6 19.3 13.9Q18.95 12.6 17.6 12.25Q18.95 11.9 19.3 10.6Z" fill="currentColor"/>
+    <path d="M9.2 4.1Q9.5 5.1 10.5 5.4Q9.5 5.7 9.2 6.7Q8.9 5.7 7.9 5.4Q8.9 5.1 9.2 4.1Z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="sf-app-badge-fill" viewBox="0 0 24 24">
+    <path d="M7.2 6.5h6.35a4.7 4.7 0 0 0 3.95 3.95v6.35a3.7 3.7 0 0 1-3.7 3.7H7.2a3.7 3.7 0 0 1-3.7-3.7V10.2a3.7 3.7 0 0 1 3.7-3.7Z" fill="currentColor"/>
+    <circle cx="18.2" cy="5.8" r="3.1" fill="currentColor"/>
+  </symbol>
+</svg>
